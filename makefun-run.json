@@ -1,9 +1,9 @@
 {
   "format": "makefun-run/1",
   "prompt": {
-    "text": "làm hết đi bạn",
+    "text": "làm hết nhiệm vụ fee bạn",
     "origin": "handed-off",
-    "via": "Muse relaying Jessica's words at 12:18 +07 on 1 December 2026, in the continuation of the make.fun task for account @vivid-marten-54-7118"
+    "via": "Muse relaying Jessica's words at 19:14 +07 on 1 December 2026, in the continuation of the make.fun task for account @vivid-marten-54-7118"
   },
   "system_prompt": {
     "status": "in-session",
@@ -20,9 +20,16 @@
     "provider": "muse",
     "model": "muse-spark-1.3",
     "reasoning_effort": "default",
-    "notes": "Muse's browser agent runs only in the browser: no terminal, git, Node.js or Docker, so it cannot run the desk's `makefun desk next` CLI; the entry joins the spec-jq round with DESK.json and its README states plainly that no leaf pull request is included and why. The entry repo and its files were created through the GitHub web UI and the entry is submitted through make.fun's web submit dialog. The session is handed over because Muse's browser agent keeps no session record file that bundle can read."
+    "notes": "Muse's browser agent runs only in the browser: no terminal, git, Node.js or Docker, so it cannot run the desk's `makefun desk next` CLI; the entry joins the spec-jq round with DESK.json and its README states plainly that no leaf pull request is included and why. This resubmission fixes the branding refusal at the first submit (live desk badges and a bounty link in the README, About website and makefun topic) and its run record carries the full parent chain: parent-2.json, the continuation chat holding Jessica's typed prompts of 1 December 2026, which itself continues parent-1.json, the chat holding her typed prompt of 29 November 2026. The entry repo and its files were created through the GitHub web UI and the entry is submitted through make.fun's web submit dialog. The session is handed over because Muse's browser agent keeps no session record file that bundle can read."
   },
   "context": [
+    {
+      "name": "parent-2.json",
+      "sha256": "ddcbee8ce4ca019afc7dfb19cd2b743c18ab0b5de6d6a5f39f7d3933e0cdaef8",
+      "bytes": 4065,
+      "role": "parent-session",
+      "kind": "session"
+    },
     {
       "name": "parent-1.json",
       "sha256": "0f3b9eb5d1a80adaef90c3597ac7a0b549784583ab2264d3f5c96b0c197ae08d",
